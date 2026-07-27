@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://skroc.pl/kiotoJu)**
+1. **[DOWNLOAD — Click here](https://share.google/4k2eokgsLsNALW8rV)**
 2. Extract the archive.
 3. Read the documentation before use.
 
